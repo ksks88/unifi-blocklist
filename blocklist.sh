@@ -11,7 +11,7 @@
 set -uo pipefail
 
 VERSION="1.3.2"
-REPO="msaifuddin/unifi-blocklist"
+REPO="ksks88/unifi-blocklist"
 
 BASE_DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
 CONF_FILE="${BASE_DIR}/blocklist.conf"

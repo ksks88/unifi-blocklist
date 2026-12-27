@@ -2,7 +2,7 @@
 #
 # Installer / updater for unifi-blocklist. Run on the gateway as root:
 #
-#   curl -fsSL https://raw.githubusercontent.com/msaifuddin/unifi-blocklist/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/ksks88/unifi-blocklist/main/install.sh | bash
 #
 # Re-running it updates the scripts and keeps your settings
 # (blocklist.conf, categories.enabled, custom-block.list, state/).
@@ -12,7 +12,7 @@
 
 set -euo pipefail
 
-REPO="msaifuddin/unifi-blocklist"
+REPO="ksks88/unifi-blocklist"
 TAG="${TAG:-}"
 BRANCH="${BRANCH:-}"
 DEST="/data/unifi-blocklist"
